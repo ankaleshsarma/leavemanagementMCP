@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "LeaveManagementSystem": {
+      "command": "C:\\Users\\Asus\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "C:\\Users\\Asus\\Desktop\\leavemanagementMCP\\main.py"
+      ],
+      "env": {}
+    }
+  }
+}
